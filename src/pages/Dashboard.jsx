@@ -159,8 +159,8 @@ const Dashboard = () => {
       <section className="news-section">
         <h2 className="section-title">Latest News</h2>
         <div className="news-card">
-          <h3>Bitcoin Halving Event Coming Soon</h3>
-          <p className="news-excerpt">The next Bitcoin halving is expected in April 2024, which historically has led to bull markets.</p>
+          <h3>Bitcoin Halving Update</h3>
+          <p className="news-excerpt">The fourth Bitcoin halving was mined on 20 April 2024 at block 840,000, reducing the block reward from 6.25 to 3.125 BTC. The next halving is estimated for block 1,050,000 (around 2028).</p>
           <div className="news-meta">
             <span className="news-date">Today</span>
             <span className="news-source">CryptoNews</span>
